@@ -56,3 +56,11 @@ Atuo na interseção entre **banco de dados, sustentação de produção e desen
 | **E-commerce Responsivo (Vans)** | Next.js · React · JavaScript · CSS | Loja virtual responsiva desenvolvida em equipe com catálogo navegável. | [Código](https://github.com/vnz1nx/ecommerce-vans-nextjs) · [Demo](https://vans-projeto2-ano.vercel.app/) |
 | **Stuart e o Castelo Perdido** | Next.js · React · JavaScript | Jogo interativo de labirinto no navegador com lógica de matriz e detecção de colisão. | [Código](https://github.com/vnz1nx/jogo-labirinto-nextjs) · [Demo](https://labirinto-rho.vercel.app/) |
 | **Portfólio Profissional** | React · TypeScript · Tailwind CSS | Portfólio pessoal apresentando experiência, estudos de caso e projetos. | [Código](https://github.com/vnz1nx/portfolio-profissional) |
+
+## Contato & Links
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcos-vinicius-306151275)
+[![E-mail](https://img.shields.io/badge/E--mail-marcosvgp14%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:marcosvgp14@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-vnz1nx-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vnz1nx)
+
+*Disponível para oportunidades remotas (Brasil) ou presenciais/híbridas em Goiânia - GO.*
