@@ -46,3 +46,13 @@ Atuo na interseção entre **banco de dados, sustentação de produção e desen
 ![Linux](https://img.shields.io/badge/Ubuntu_Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+## Projetos em Destaque
+
+| Projeto | Stack | Descrição | Links |
+| :--- | :--- | :--- | :--- |
+| **Gestão de Usuários e Atividades** | Java · Servlets/JSP · JDBC · SQL (H2) | Aplicação web MVC com autenticação, CRUD, busca filtrada e histórico vinculado por chave estrangeira (`ON DELETE CASCADE`). | [Código](https://github.com/vnz1nx/pagina-usuario-java-sql) |
+| **Gerenciador de Tarefas** | Java · MVC | Sistema de organização de tarefas com categorias e recorrência em arquitetura MVC. | [Código](https://github.com/vnz1nx/gerenciador-tarefas-java) |
+| **E-commerce Responsivo (Vans)** | Next.js · React · JavaScript · CSS | Loja virtual responsiva desenvolvida em equipe com catálogo navegável. | [Código](https://github.com/vnz1nx/ecommerce-vans-nextjs) · [Demo](https://vans-projeto2-ano.vercel.app/) |
+| **Stuart e o Castelo Perdido** | Next.js · React · JavaScript | Jogo interativo de labirinto no navegador com lógica de matriz e detecção de colisão. | [Código](https://github.com/vnz1nx/jogo-labirinto-nextjs) · [Demo](https://labirinto-rho.vercel.app/) |
+| **Portfólio Profissional** | React · TypeScript · Tailwind CSS | Portfólio pessoal apresentando experiência, estudos de caso e projetos. | [Código](https://github.com/vnz1nx/portfolio-profissional) |
