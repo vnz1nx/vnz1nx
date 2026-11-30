@@ -9,6 +9,10 @@ Goiânia, GO · Técnico em Informática para Internet (IF Goiano) · Engenharia
 
 Atuo na interseção entre **banco de dados, sustentação de produção e desenvolvimento de software**, com foco em integridade referencial, otimização de consultas SQL e automação de rotinas.
 
+### Foco Atual
+- **Dados & SQL:** modelagem relacional, validação de integridade em migrações e tuning de queries em PostgreSQL e MySQL.
+- **Engenharia & Sustentação:** aplicações em Java, Python e React/TypeScript, versionamento limpo e ambientes Linux (Ubuntu).
+
 ### Experiência
 - **Desenvolvedor Júnior — DBA / Data Migration** · *Metaprime Sistemas* (`Ago 2025 – Fev 2026`, Goiânia, GO)
   - Migração de dados e validação de integridade em sistemas de clientes com **PostgreSQL** e **MySQL**.
