@@ -83,3 +83,5 @@ Atuo na interseção entre **banco de dados, sustentação de produção e desen
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=vnz1nx&show_icons=true&hide_border=true&theme=transparent&locale=pt-br" alt="Estatísticas do GitHub de vnz1nx" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vnz1nx&layout=compact&hide_border=true&theme=transparent&locale=pt-br" alt="Linguagens mais usadas por vnz1nx" />
 </div>
+
+<p> apenas testes </p>
