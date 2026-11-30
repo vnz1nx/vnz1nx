@@ -20,6 +20,14 @@ Atuo na interseção entre **banco de dados, sustentação de produção e desen
 - **Bacharelado em Engenharia de Software** — *UniGoiás* (Em andamento · Previsão Nov 2029)
 - **Técnico em Informática para Internet** — *IF Goiano — Campus Trindade* (Concluído · Dez 2024)
 
+### Certificações & Idiomas
+- **Introdução a Python (20h)** — AKCIT / UFG (`2026`)
+- **Java Development** — FIAP (`2026`)
+- **Versionamento com Git e GitHub** & **Curso de C Completo** — Danki Code (`2025`)
+- **Idiomas:** Português (Nativo) · Inglês (Intermediário — leitura técnica)
+
+---
+
 ## Stack & Tecnologias
 
 **Dados & SQL**  
