@@ -20,15 +20,29 @@ Atuo na interseção entre **banco de dados, sustentação de produção e desen
 - **Bacharelado em Engenharia de Software** — *UniGoiás* (Em andamento · Previsão Nov 2029)
 - **Técnico em Informática para Internet** — *IF Goiano — Campus Trindade* (Concluído · Dez 2024)
 
-## Áreas de conhecimento
+## Stack & Tecnologias
 
-<div>
-  <img src="https://cdn.worldvectorlogo.com/logos/c-1.svg" alt="C" width="44" height="44" />
-  <img src="https://logospng.org/download/java/logo-java-4096.png" alt="Java" width="60" height="44" />
-  <img src="https://logospng.org/download/html-5/logo-html-5-256.png" alt="HTML5" width="44" height="44" />
-  <img src="https://logospng.org/download/css-3/logo-css-3-256.png" alt="CSS3" width="44" height="44" />
-  <img src="https://logospng.org/download/javascript/logo-javascript-256.png" alt="JavaScript" width="44" height="44" />
-  <img src="https://logospng.org/download/react/logo-react-256.png" alt="React" width="44" height="44" />
-  <img src="https://cdn.worldvectorlogo.com/logos/next-js.svg" alt="Next.js" width="44" height="44" />
-  <img src="https://logospng.org/download/postgresql/postgresql-512.png" alt="PostgreSQL" width="44" height="44" />
-</div>
+**Dados & SQL**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![H2 Database](https://img.shields.io/badge/H2_Database-1E4E8C?style=flat-square)
+![JDBC](https://img.shields.io/badge/JDBC-ED8B00?style=flat-square)
+
+**Back-end & Automação**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+
+**Front-end & Mobile**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Ambiente & Ferramentas**  
+![Linux](https://img.shields.io/badge/Ubuntu_Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
