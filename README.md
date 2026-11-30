@@ -64,3 +64,10 @@ Atuo na interseção entre **banco de dados, sustentação de produção e desen
 [![GitHub](https://img.shields.io/badge/GitHub-vnz1nx-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vnz1nx)
 
 *Disponível para oportunidades remotas (Brasil) ou presenciais/híbridas em Goiânia - GO.*
+
+## Atividade no GitHub
+
+<div>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vnz1nx&show_icons=true&hide_border=true&theme=transparent&locale=pt-br" alt="Estatísticas do GitHub de vnz1nx" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vnz1nx&layout=compact&hide_border=true&theme=transparent&locale=pt-br" alt="Linguagens mais usadas por vnz1nx" />
+</div>
